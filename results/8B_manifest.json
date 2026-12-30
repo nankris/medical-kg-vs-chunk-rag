@@ -1,0 +1,17 @@
+{
+  "model": [
+    "Qwen/Qwen3-8B",
+    "b968826d9c46dd6066d109eabc6255188de91218"
+  ],
+  "bge": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "k": 5,
+  "seed": 2846,
+  "dataset": "3c2ce4241646a9faf6ec403a2bdd8e77d7d5886bc9c841f761f5909919911c38",
+  "runner": "6d4fa9c872e9f8036217bb6bce16d9df00e5a6c5dfac5f09ad2f92e85c6f703a",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "bnb": "0.51.0",
+  "sentence_transformers": "5.7.0",
+  "draws": 10000
+}
